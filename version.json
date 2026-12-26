@@ -1,7 +1,7 @@
 {
-  "versionCode": 18,
-  "versionName": "1.16",
-  "apk": "https://github.com/RO625/ledger-updates/releases/download/v1.16/ledger-1.16.apk",
-  "sha256": "21825387b23c71254bcc1572688226d60b4a1c0cfd5db08b53ae148878b3a629",
-  "notes": "Ledger now tells you when payments are missing or an account doesn't add up. Rides after midnight count for the evening before. More Uber rides are recognised."
+  "versionCode": 19,
+  "versionName": "1.17",
+  "apk": "https://github.com/RO625/ledger-updates/releases/download/v1.17/ledger-1.17.apk",
+  "sha256": "17dfd22ee1a2aeed1656446fc60014c9ddfec07d26142e63ce283cb49b0aae44",
+  "notes": "The Plan page now has a Subscriptions section. It knows many more services, shows one after a single payment, and handles several from one shop, such as Google Play."
 }
