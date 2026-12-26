@@ -1,7 +1,7 @@
 {
-  "versionCode": 14,
-  "versionName": "1.12",
-  "apk": "https://github.com/RO625/ledger-updates/releases/download/v1.12/ledger-1.12.apk",
-  "sha256": "de6c57e21d88e88cfc161fd0f62bbf49c8a98f74a14b7fe7baef4192dccee83f",
-  "notes": "Connect one or more Gmail accounts so Ledger can read old and new ride, food and bank emails."
+  "versionCode": 15,
+  "versionName": "1.13",
+  "apk": "https://github.com/RO625/ledger-updates/releases/download/v1.13/ledger-1.13.apk",
+  "sha256": "a9c77608c2bee00446c26e4eb70ffc0a23f19ac231197c933620587105c946ae",
+  "notes": "Add payments Ledger missed from your bank's PDF statement, chosen on the phone or found in your Gmail."
 }
