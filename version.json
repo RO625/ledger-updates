@@ -1,7 +1,7 @@
 {
-  "versionCode": 11,
-  "versionName": "1.9",
-  "apk": "https://github.com/RO625/ledger-updates/releases/download/v1.9/ledger-1.9.apk",
-  "sha256": "c432edda8ac74fd76aae9b2c8540a5ed0a31f6cfccc41d9d614916bb3bef9975",
-  "notes": "Can remember where you were when you paid. Off until you turn on Save where I pay in Settings."
+  "versionCode": 12,
+  "versionName": "1.10",
+  "apk": "https://github.com/RO625/ledger-updates/releases/download/v1.10/ledger-1.10.apk",
+  "sha256": "bcb8a9cd5cd6e1830475efc3de78a499f1608bff0744108eddbc559d2ed1f90e",
+  "notes": "Recognises Uber, Zomato and Toing payments from their receipt emails, and asks when it isn't sure."
 }
