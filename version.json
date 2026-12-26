@@ -1,7 +1,7 @@
 {
-  "versionCode": 13,
-  "versionName": "1.11",
-  "apk": "https://github.com/RO625/ledger-updates/releases/download/v1.11/ledger-1.11.apk",
-  "sha256": "2dda8a5879e4b015e5f96e922f4cdb55ffb1f637890cc37d617efc0b45c4f029",
-  "notes": "Labels have a Save button, more categories that stay in place, and a list to fix earlier ones. Rides count toward your travel plan by themselves. Choose the day to start counting from. Confirm your balance in two taps. The main buttons are now at the bottom."
+  "versionCode": 14,
+  "versionName": "1.12",
+  "apk": "https://github.com/RO625/ledger-updates/releases/download/v1.12/ledger-1.12.apk",
+  "sha256": "de6c57e21d88e88cfc161fd0f62bbf49c8a98f74a14b7fe7baef4192dccee83f",
+  "notes": "Connect one or more Gmail accounts so Ledger can read old and new ride, food and bank emails."
 }
