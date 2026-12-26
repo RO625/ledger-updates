@@ -1,7 +1,7 @@
 {
-  "versionCode": 7,
-  "versionName": "1.5",
-  "apk": "https://github.com/RO625/ledger-updates/releases/download/v1.5/ledger-1.5.apk",
-  "sha256": "d5082edb0cea63ca38a559ff5306d6d475d06f89d03bbfa4eee465e464d3cfc0",
-  "notes": "A smaller, cleaner widget."
+  "versionCode": 8,
+  "versionName": "1.6",
+  "apk": "https://github.com/RO625/ledger-updates/releases/download/v1.6/ledger-1.6.apk",
+  "sha256": "2383e53435a736f2b15c06728cdc2aa3d5776908a5b100000b4de8da5b532409",
+  "notes": "Settings is now in the bar at the bottom."
 }
