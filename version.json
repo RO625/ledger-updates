@@ -1,7 +1,7 @@
 {
-  "versionCode": 15,
-  "versionName": "1.13",
-  "apk": "https://github.com/RO625/ledger-updates/releases/download/v1.13/ledger-1.13.apk",
-  "sha256": "a9c77608c2bee00446c26e4eb70ffc0a23f19ac231197c933620587105c946ae",
-  "notes": "Add payments Ledger missed from your bank's PDF statement, chosen on the phone or found in your Gmail."
+  "versionCode": 16,
+  "versionName": "1.14",
+  "apk": "https://github.com/RO625/ledger-updates/releases/download/v1.14/ledger-1.14.apk",
+  "sha256": "0964c28e5bf8aff71c8024f51003a17a358541b156c0ab42242924eb581cfb0b",
+  "notes": "Share a payment from Paytm or another app to add it. Payments only Paytm or PhonePe reports now count straight away."
 }
