@@ -1,7 +1,7 @@
 {
-  "versionCode": 10,
-  "versionName": "1.8",
-  "apk": "https://github.com/RO625/ledger-updates/releases/download/v1.8/ledger-1.8.apk",
-  "sha256": "3e973d455d92287bfbe4f6d5a459da7b30989867bb9a5e13ae48ce8dfb4fe645",
-  "notes": "Daily plans free unused days, plans can repeat, and an early salary can count for next month. Spending is now on the Payments page."
+  "versionCode": 11,
+  "versionName": "1.9",
+  "apk": "https://github.com/RO625/ledger-updates/releases/download/v1.9/ledger-1.9.apk",
+  "sha256": "c432edda8ac74fd76aae9b2c8540a5ed0a31f6cfccc41d9d614916bb3bef9975",
+  "notes": "Can remember where you were when you paid. Off until you turn on Save where I pay in Settings."
 }
