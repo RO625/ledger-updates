@@ -1,7 +1,7 @@
 {
-  "versionCode": 3,
-  "versionName": "1.1",
-  "apk": "https://github.com/RO625/ledger-updates/releases/download/v1.1/ledger-1.1.apk",
-  "sha256": "3bb86df78535625265cc11c14c2a2e392496856303b3e445124c5d0072752cbf",
-  "notes": "Updates install soon after you close the app."
+  "versionCode": 4,
+  "versionName": "1.2",
+  "apk": "https://github.com/RO625/ledger-updates/releases/download/v1.2/ledger-1.2.apk",
+  "sha256": "e1c38f8aeb11498eda40fb3c489e73eede8c4e01b4185424a55e9171374038f3",
+  "notes": "Reads Kotak's email alerts more accurately."
 }
