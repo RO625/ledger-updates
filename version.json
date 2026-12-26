@@ -1,7 +1,7 @@
 {
-  "versionCode": 5,
-  "versionName": "1.3",
-  "apk": "https://github.com/RO625/ledger-updates/releases/download/v1.3/ledger-1.3.apk",
-  "sha256": "c929a7865bf63f13ad4b0d8497c3d6e8ea6ab08242bf6780cc2cdc6047cc94c8",
-  "notes": "Fixes the wrong total after importing old SMS, and asks for your real balances."
+  "versionCode": 6,
+  "versionName": "1.4",
+  "apk": "https://github.com/RO625/ledger-updates/releases/download/v1.4/ledger-1.4.apk",
+  "sha256": "ceb230453c5d32bce08f4c3cc82940a3e02e7a277c2d20b68a6f34b4b1e0c670",
+  "notes": "Transfers between your accounts now show the bank's name."
 }
