@@ -1,7 +1,7 @@
 {
-  "versionCode": 4,
-  "versionName": "1.2",
-  "apk": "https://github.com/RO625/ledger-updates/releases/download/v1.2/ledger-1.2.apk",
-  "sha256": "e1c38f8aeb11498eda40fb3c489e73eede8c4e01b4185424a55e9171374038f3",
-  "notes": "Reads Kotak's email alerts more accurately."
+  "versionCode": 5,
+  "versionName": "1.3",
+  "apk": "https://github.com/RO625/ledger-updates/releases/download/v1.3/ledger-1.3.apk",
+  "sha256": "c929a7865bf63f13ad4b0d8497c3d6e8ea6ab08242bf6780cc2cdc6047cc94c8",
+  "notes": "Fixes the wrong total after importing old SMS, and asks for your real balances."
 }
