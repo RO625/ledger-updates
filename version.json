@@ -1,7 +1,7 @@
 {
-  "versionCode": 9,
-  "versionName": "1.7",
-  "apk": "https://github.com/RO625/ledger-updates/releases/download/v1.7/ledger-1.7.apk",
-  "sha256": "c366d2a5ba610a124c9ee278b526ee3f39627d2cf439d698a09ffa20f9d05ae6",
-  "notes": "Home is now in the middle of the bottom bar, and a little bigger."
+  "versionCode": 10,
+  "versionName": "1.8",
+  "apk": "https://github.com/RO625/ledger-updates/releases/download/v1.8/ledger-1.8.apk",
+  "sha256": "3e973d455d92287bfbe4f6d5a459da7b30989867bb9a5e13ae48ce8dfb4fe645",
+  "notes": "Daily plans free unused days, plans can repeat, and an early salary can count for next month. Spending is now on the Payments page."
 }
