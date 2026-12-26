@@ -1,7 +1,7 @@
 {
-  "versionCode": 17,
-  "versionName": "1.15",
-  "apk": "https://github.com/RO625/ledger-updates/releases/download/v1.15/ledger-1.15.apk",
-  "sha256": "7b715ff51886dfe5b30b8b018405b4ddfcc3e9bc9e4cf68ae97138740bf8f6a7",
-  "notes": "The Plan page now suggests what to keep aside, worked out from your past payments: bills that repeat and everyday habits. Nothing is kept aside until you say so."
+  "versionCode": 18,
+  "versionName": "1.16",
+  "apk": "https://github.com/RO625/ledger-updates/releases/download/v1.16/ledger-1.16.apk",
+  "sha256": "21825387b23c71254bcc1572688226d60b4a1c0cfd5db08b53ae148878b3a629",
+  "notes": "Ledger now tells you when payments are missing or an account doesn't add up. Rides after midnight count for the evening before. More Uber rides are recognised."
 }
