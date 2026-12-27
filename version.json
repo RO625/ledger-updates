@@ -1,7 +1,7 @@
 {
-  "versionCode": 20,
-  "versionName": "1.18",
-  "apk": "https://github.com/RO625/ledger-updates/releases/download/v1.18/ledger-1.18.apk",
-  "sha256": "0c7afdfbfa0b5c1e9cf28e318f58e68922f8f59c595b6eba9abf5074171fb768",
-  "notes": "Swipe down on Home to refresh. Ledger looks for a ride's receipt within a minute or so of paying, recognises the driver by name, and no longer loses alerts you swipe away."
+  "versionCode": 21,
+  "versionName": "1.19",
+  "apk": "https://github.com/RO625/ledger-updates/releases/download/v1.19/ledger-1.19.apk",
+  "sha256": "80d0313298e38c65357827bd356fdf785604cb5e23be4826980da948a77b05d7",
+  "notes": "Rides are matched by the amount, up to 5 rupees over the bill, whoever was paid. With location on, Ledger asks if a payment was a ride when you travelled just before it."
 }
