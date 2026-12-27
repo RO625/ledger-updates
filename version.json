@@ -1,7 +1,7 @@
 {
-  "versionCode": 22,
-  "versionName": "1.20",
-  "apk": "https://github.com/RO625/ledger-updates/releases/download/v1.20/ledger-1.20.apk",
-  "sha256": "7ca1c32f9bd202439753cc96e8ee226c0fe740633afc78f1970a1f8d34adce5b",
-  "notes": "Two new pages, both on Home. Stats shows your spending as a pie chart by category. Groceries keeps count of what you buy, how long it lasts and when you'll need it again."
+  "versionCode": 23,
+  "versionName": "1.21",
+  "apk": "https://github.com/RO625/ledger-updates/releases/download/v1.21/ledger-1.21.apk",
+  "sha256": "a591414d8b23ddc962d7e2664b8fc85d8553b8b7e701076beec518fceaf6871b",
+  "notes": "Daily costs like office travel now carry over and show if you're in plus or over. Also new: what you can spend each day, bill reminders, savings goals, a shopping list, price changes and your last 6 months side by side."
 }
