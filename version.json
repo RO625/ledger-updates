@@ -1,7 +1,7 @@
 {
-  "versionCode": 21,
-  "versionName": "1.19",
-  "apk": "https://github.com/RO625/ledger-updates/releases/download/v1.19/ledger-1.19.apk",
-  "sha256": "80d0313298e38c65357827bd356fdf785604cb5e23be4826980da948a77b05d7",
-  "notes": "Rides are matched by the amount, up to 5 rupees over the bill, whoever was paid. With location on, Ledger asks if a payment was a ride when you travelled just before it."
+  "versionCode": 22,
+  "versionName": "1.20",
+  "apk": "https://github.com/RO625/ledger-updates/releases/download/v1.20/ledger-1.20.apk",
+  "sha256": "7ca1c32f9bd202439753cc96e8ee226c0fe740633afc78f1970a1f8d34adce5b",
+  "notes": "Two new pages, both on Home. Stats shows your spending as a pie chart by category. Groceries keeps count of what you buy, how long it lasts and when you'll need it again."
 }
