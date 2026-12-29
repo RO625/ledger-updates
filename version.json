@@ -1,7 +1,7 @@
 {
-  "versionCode": 24,
-  "versionName": "1.22",
-  "apk": "https://github.com/RO625/ledger-updates/releases/download/v1.22/ledger-1.22.apk",
-  "sha256": "f2509bb9133b089e0a3d7981417e05aa8665cacf1bb49bf8f18e36b4f496d9ac",
-  "notes": "Monthly and weekly summaries from your bank app no longer count as a payment. One that was already counted is taken out by itself."
+  "versionCode": 25,
+  "versionName": "1.23",
+  "apk": "https://github.com/RO625/ledger-updates/releases/download/v1.23/ledger-1.23.apk",
+  "sha256": "d32619641f7e01c3e215905419690e5fdf2ffd955a6ae1132351072cfd8b3e45",
+  "notes": "One payment can now count toward several plans, next month's too, and toward loans: tap I've paid this. If Google refuses a Gmail sign-in, Ledger says why and has a Try again button."
 }
