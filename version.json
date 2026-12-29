@@ -1,7 +1,7 @@
 {
-  "versionCode": 27,
-  "versionName": "1.25",
-  "apk": "https://github.com/RO625/ledger-updates/releases/download/v1.25/ledger-1.25.apk",
-  "sha256": "85c8082afd1d3cc24d3b56c8ce9ae9fc4443223eedb7397bc558b0534d30fc90",
-  "notes": "The first look through a Gmail account now keeps to Google's speed limit, so a full mailbox no longer stops it halfway."
+  "versionCode": 28,
+  "versionName": "1.26",
+  "apk": "https://github.com/RO625/ledger-updates/releases/download/v1.26/ledger-1.26.apk",
+  "sha256": "9d0445ec04708187da62dfdbf0819ff566fc81abfe2991d18ad9b1b217dff7ca",
+  "notes": "Bank statements: the first line is read even without an opening balance, a heading is no longer taken for a payment, and a line Ledger skips is shown in full so you can add it by hand."
 }
