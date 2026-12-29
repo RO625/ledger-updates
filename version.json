@@ -1,7 +1,7 @@
 {
-  "versionCode": 26,
-  "versionName": "1.24",
-  "apk": "https://github.com/RO625/ledger-updates/releases/download/v1.24/ledger-1.24.apk",
-  "sha256": "0ec875cbf30109675af4f8de8476bfd0df973eef5b883ac5c443db43206e242d",
-  "notes": "You can connect Gmail by signing in with Google, without app passwords. It needs a one-time setup with Google first. App passwords still work."
+  "versionCode": 27,
+  "versionName": "1.25",
+  "apk": "https://github.com/RO625/ledger-updates/releases/download/v1.25/ledger-1.25.apk",
+  "sha256": "85c8082afd1d3cc24d3b56c8ce9ae9fc4443223eedb7397bc558b0534d30fc90",
+  "notes": "The first look through a Gmail account now keeps to Google's speed limit, so a full mailbox no longer stops it halfway."
 }
