@@ -1,7 +1,7 @@
 {
-  "versionCode": 29,
-  "versionName": "1.27",
-  "apk": "https://github.com/RO625/ledger-updates/releases/download/v1.27/ledger-1.27.apk",
-  "sha256": "76ce660d25ddcd11a40e5d7c307da9a5eaa721e44bf7ce0554a1c4eada7d20a1",
-  "notes": "The card about payments that don't add up: a statement line Ledger skipped but already knew no longer counts twice. If one payment explains the difference, the card names it. If something is missing, you can add it from the card."
+  "versionCode": 30,
+  "versionName": "1.28",
+  "apk": "https://github.com/RO625/ledger-updates/releases/download/v1.28/ledger-1.28.apk",
+  "sha256": "fe4814090defe22a5d8c8fe1e15d284cae480aacd024b605e3de2835a9c32690",
+  "notes": "Balances now follow the method accountants use: your bank's closing balance plus everything after it. A new page ticks off every payment on your statement and shows the exact day and place where something is missing or here twice. Leftover unexplained entries go away once the statement explains them."
 }
